@@ -1,0 +1,12 @@
+{
+  "name": "careerconnect-api-website",
+  "version": "1.0.0",
+  "description": "CareerConnect API Website - Beginner full-stack project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
